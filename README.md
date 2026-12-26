@@ -1,30 +1,42 @@
-# 📊 Análisis de la Brecha Salarial y Estructura Sectorial (España vs UE)
+**Idioma:** **Español** · [English](README.en.md)
 
-> **Proyecto Final - Análisis Exploratorio de Datos y Visualización (AEDV)**
->
-> Un estudio visual sobre la "Paradoja de la Eficiencia" y el impacto del modelo productivo en los salarios de Canarias y España.
+# 📊 Brecha salarial y estructura sectorial: España frente a la UE
 
-## 🚀 Accesos Directos
+Estudio visual sobre por qué los salarios son más bajos en España y Canarias, y qué peso tiene en ello el modelo productivo.
 
-* 📄 **[Ver Memoria del Proyecto (Web)](https://aledelgadoo.github.io/aedv-estudio-desigualdad-laboral/)**
-* 📈 **[Ver Dashboard Interactivo](https://aledelgadoo.shinyapps.io/shinyapps/)**
+**Alejandro Delgado Valera** · Asignatura *Análisis Exploratorio de Datos y Visualización* · ULPGC
 
----
+- 📄 **[Memoria del proyecto (web)](https://aledelgadoo.github.io/aedv-estudio-desigualdad-laboral/)**
+- 📈 **[Dashboard interactivo](https://aledelgadoo.shinyapps.io/shinyapps/)**
 
-## 📂 Contenido del Repositorio
+## Qué muestra
 
-Este repositorio contiene todo el ciclo de vida del dato, desde la extracción hasta la visualización final.
+**Coste laboral por hora trabajada.** En la comparativa, España (22,7 €) queda por detrás de Italia y lejos de Alemania (36,7 €).
 
-* **`ModeloMemoriaProyectoPersonalAEDV...Rmd`**: Código fuente de la memoria narrativa (R Markdown).
-* **`DashboardProyectoPersonalAEDV...Rmd`**: Código fuente del cuadro de mandos interactivo (Shiny/Flexdashboard).
-* **`index.html`**: Versión compilada de la memoria para su visualización web directa (GitHub Pages).
-* **`📁 data/`**: Datasets procesados y limpios provenientes de Eurostat e INE.
-* **`📁 scripts/`**: Scripts auxiliares para la carga, limpieza y transformación de datos (ETL).
-* **`📁 images/`**: Recursos gráficos y visualizaciones estáticas generadas.
+![Países con mayor coste laboral por hora trabajada](ModeloMemoriaProyectoPersonalAEDV_AlejandroDelgadoValera_files/figure-html/mayor-coste-laboral-hora-1.png)
 
-## 🛠️ Tecnologías
+**La diferencia no es cosa de un solo sector.**
 
-El proyecto ha sido desarrollado íntegramente en **R** utilizando:
-* **IDE:** RStudio
-* **Visualización:** `ggplot2`, `plotly`, `highcharter`, `leaflet`.
-* **Despliegue:** `flexdashboard`, `shiny`.
+![Coste laboral medio por sector y país](ModeloMemoriaProyectoPersonalAEDV_AlejandroDelgadoValera_files/figure-html/heatmap-sector-paises-1.png)
+
+**Sectores por comunidad autónoma.**
+
+![Coste laboral por sector y comunidad](ModeloMemoriaProyectoPersonalAEDV_AlejandroDelgadoValera_files/figure-html/heatmap-sector-comunidades-1.png)
+
+## Contenido
+
+| Ruta | Descripción |
+|---|---|
+| `ModeloMemoriaProyectoPersonalAEDV…Rmd` | Código de la memoria (R Markdown) |
+| `DashboardProyectoPersonalAEDV…Rmd` | Código del cuadro de mandos (flexdashboard + Shiny) |
+| `index.html` | Memoria compilada, publicada con GitHub Pages |
+| `data/` | Datos de Eurostat e INE |
+| `scripts/` | Carga y transformación de datos |
+
+## Tecnologías
+
+R · RStudio · ggplot2 · plotly · highcharter · leaflet · flexdashboard · Shiny
+
+<p align="center">
+  <img width="50%" alt="ULPGC" src="https://github.com/user-attachments/assets/b4c47d04-6ee6-4bc7-af93-7d05c473e2d6" />
+</p>
